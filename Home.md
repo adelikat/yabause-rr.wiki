@@ -1,3 +1,5 @@
+TODO: format this, this was copy pasted from a googelcode wiki page
+
 new / c++ .ymv format specifications
 
 An fm2 variant.  Example:
